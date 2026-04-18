@@ -1,0 +1,99 @@
+{
+  "title": "Reduced-dose direct oral anticoagulants for extended venous thromboembolism prevention",
+  "slug": "reduced-dose-doacs-vte-demo",
+  "author": "Mahmood Ahmad",
+  "date": "2026-03-26",
+  "body": "In adults receiving extended anticoagulation after venous thromboembolism, do reduced-dose direct oral anticoagulants preserve efficacy while lowering bleeding versus full-dose therapy? Three randomized trials with 8,615 participants compared reduced-dose and full-dose direct oral anticoagulants for secondary prevention. Investigators systematically searched major databases through March 20, 2025 and pooled trial outcomes as risk ratios with 95% confidence intervals. Reduced-dose therapy lowered major bleeding, with pooled risk ratio 0.49 and 95% confidence interval 0.29 to 0.81. Clinically relevant nonmajor bleeding and all-cause mortality also favored dose reduction, while recurrent venous thromboembolism, pulmonary embolism outcomes, and deep vein thrombosis recurrence remained statistically similar. These findings support reduced-dose regimens as a reasonable long-term option when bleeding avoidance is a clinical priority after initial treatment in routine practice settings. Confidence is limited by only three trials, sparse fatal event counts, and the need for longer follow-up to confirm durability across patient subgroups and to define which patients can safely de-intensify therapy.",
+  "word_count": 156,
+  "sentence_count": 7,
+  "sentences": [
+    {
+      "role": "Question",
+      "text": "In adults receiving extended anticoagulation after venous thromboembolism, do reduced-dose direct oral anticoagulants preserve efficacy while lowering bleeding versus full-dose therapy?"
+    },
+    {
+      "role": "Dataset",
+      "text": "Three randomized trials with 8,615 participants compared reduced-dose and full-dose direct oral anticoagulants for secondary prevention."
+    },
+    {
+      "role": "Method",
+      "text": "Investigators systematically searched major databases through March 20, 2025 and pooled trial outcomes as risk ratios with 95% confidence intervals."
+    },
+    {
+      "role": "Primary result",
+      "text": "Reduced-dose therapy lowered major bleeding, with pooled risk ratio 0.49 and 95% confidence interval 0.29 to 0.81."
+    },
+    {
+      "role": "Robustness",
+      "text": "Clinically relevant nonmajor bleeding and all-cause mortality also favored dose reduction, while recurrent venous thromboembolism, pulmonary embolism outcomes, and deep vein thrombosis recurrence remained statistically similar."
+    },
+    {
+      "role": "Interpretation",
+      "text": "These findings support reduced-dose regimens as a reasonable long-term option when bleeding avoidance is a clinical priority after initial treatment in routine practice settings."
+    },
+    {
+      "role": "Boundary",
+      "text": "Confidence is limited by only three trials, sparse fatal event counts, and the need for longer follow-up to confirm durability across patient subgroups and to define which patients can safely de-intensify therapy."
+    }
+  ],
+  "notes": {
+    "app": "Interactive HTML bundle",
+    "data": "Embedded summary rows in this demo JSON",
+    "code": "https://github.com/mahmood726-cyber/e156",
+    "doi": "Pending demo DOI",
+    "version": "0.1.0",
+    "date": "2026-03-26",
+    "certainty": "moderate",
+    "validation": "PASS",
+    "protocol": "Not included in this abstract-level demo",
+    "source_article": "https://pubmed.ncbi.nlm.nih.gov/41210567/"
+  },
+  "type": "pairwise",
+  "primary_estimand": "Risk ratio for major bleeding",
+  "validation": {
+    "status": "pass",
+    "checks": [
+      {
+        "name": "single paragraph",
+        "ok": true,
+        "detail": "Body must not contain blank-line paragraph breaks."
+      },
+      {
+        "name": "sentence count",
+        "ok": true,
+        "detail": "Found 7 sentences."
+      },
+      {
+        "name": "word count",
+        "ok": true,
+        "detail": "Found 156 words."
+      },
+      {
+        "name": "no headings",
+        "ok": true,
+        "detail": "No markdown headings allowed in body."
+      },
+      {
+        "name": "no links",
+        "ok": true,
+        "detail": "No links or DOI links allowed in body."
+      },
+      {
+        "name": "result sentence has interval",
+        "ok": true,
+        "detail": "Sentence 4 should include a quantitative result such as a percentage, count, or interval."
+      },
+      {
+        "name": "result sentence has estimand",
+        "ok": true,
+        "detail": "Sentence 4 should name an effect measure or test metric."
+      },
+      {
+        "name": "boundary sentence present",
+        "ok": true,
+        "detail": "Sentence 7 should express a limitation, harm, or scope boundary."
+      }
+    ]
+  },
+  "schema": "e156-v0.2"
+}
