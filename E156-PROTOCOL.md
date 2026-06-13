@@ -10,6 +10,8 @@
 **Date Last Updated**: 2026-04-07
 **Status**: DRAFT
 
+**Source Article**: https://pubmed.ncbi.nlm.nih.gov/41210567/
+
 **Dashboard**: [https://mahmood726-cyber.github.io/reduced-dose-doacs-vte-demo/](https://mahmood726-cyber.github.io/reduced-dose-doacs-vte-demo/)
 
 ## E156 Abstract (CURRENT BODY)
